@@ -47,3 +47,7 @@ BLE explorer/
 
 - **Windows:** works with the built-in Bluetooth adapter; a serial-capable BLE dongle is not required.
 - BLE access requires Bluetooth to be enabled and the OS to grant permission to the app.
+
+---
+
+**About the author:** I'm Aarav, a 15-year-old developer, and this project is one of my self-taught experiments. Found a bug or have an idea? Open an issue â€” I'd love to hear it.
