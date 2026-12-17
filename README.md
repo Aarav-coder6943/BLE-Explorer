@@ -2,6 +2,11 @@
 
 A desktop Bluetooth Low Energy scanner and inspector. Scan for nearby BLE devices, connect, browse their service/characteristic tree, subscribe to notifications and write values to characteristics — a debugging companion for anyone building BLE hardware.
 
+
+## Screenshots
+
+![BLE Explorer - device scan list](docs/screenshots/ble_explorer.png)
+
 ## Features
 
 - Scan for nearby BLE devices with live RSSI
